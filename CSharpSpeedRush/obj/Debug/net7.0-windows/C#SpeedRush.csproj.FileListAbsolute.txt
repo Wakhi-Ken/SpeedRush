@@ -1,0 +1,14 @@
+C:\Users\HP\Desktop\The Cave\Software\PortableGit\ALU\C#\SpeedRush\C#SpeedRush\bin\Debug\net7.0-windows\C#SpeedRush.exe
+C:\Users\HP\Desktop\The Cave\Software\PortableGit\ALU\C#\SpeedRush\C#SpeedRush\bin\Debug\net7.0-windows\C#SpeedRush.deps.json
+C:\Users\HP\Desktop\The Cave\Software\PortableGit\ALU\C#\SpeedRush\C#SpeedRush\bin\Debug\net7.0-windows\C#SpeedRush.runtimeconfig.json
+C:\Users\HP\Desktop\The Cave\Software\PortableGit\ALU\C#\SpeedRush\C#SpeedRush\bin\Debug\net7.0-windows\C#SpeedRush.dll
+C:\Users\HP\Desktop\The Cave\Software\PortableGit\ALU\C#\SpeedRush\C#SpeedRush\bin\Debug\net7.0-windows\C#SpeedRush.pdb
+C:\Users\HP\Desktop\The Cave\Software\PortableGit\ALU\C#\SpeedRush\C#SpeedRush\obj\Debug\net7.0-windows\C#SpeedRush.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\The Cave\Software\PortableGit\ALU\C#\SpeedRush\C#SpeedRush\obj\Debug\net7.0-windows\C#SpeedRush.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\The Cave\Software\PortableGit\ALU\C#\SpeedRush\C#SpeedRush\obj\Debug\net7.0-windows\C#SpeedRush.AssemblyInfo.cs
+C:\Users\HP\Desktop\The Cave\Software\PortableGit\ALU\C#\SpeedRush\C#SpeedRush\obj\Debug\net7.0-windows\C#SpeedRush.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\The Cave\Software\PortableGit\ALU\C#\SpeedRush\C#SpeedRush\obj\Debug\net7.0-windows\C#SpeedRush.dll
+C:\Users\HP\Desktop\The Cave\Software\PortableGit\ALU\C#\SpeedRush\C#SpeedRush\obj\Debug\net7.0-windows\refint\C#SpeedRush.dll
+C:\Users\HP\Desktop\The Cave\Software\PortableGit\ALU\C#\SpeedRush\C#SpeedRush\obj\Debug\net7.0-windows\C#SpeedRush.pdb
+C:\Users\HP\Desktop\The Cave\Software\PortableGit\ALU\C#\SpeedRush\C#SpeedRush\obj\Debug\net7.0-windows\C#SpeedRush.genruntimeconfig.cache
+C:\Users\HP\Desktop\The Cave\Software\PortableGit\ALU\C#\SpeedRush\C#SpeedRush\obj\Debug\net7.0-windows\ref\C#SpeedRush.dll
